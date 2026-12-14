@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+      Create account — ExpiryAlert
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="/css/auth.css">
+  </head>
+  <body>
+    <main class="auth-layout">
+      <section class="auth-story">
+        <a class="brand" href="/register.html">
+          <span class="brand-mark">
+            E
+          </span>
+          <span>
+            expiry<span class="brand-light">alert</span>
+            <small>
+              PRODUCT CARE, SIMPLIFIED
+            </small>
+          </span>
+        </a>
+        <div class="story-content">
+          <span class="story-kicker">
+            Start with the important dates
+          </span>
+          <h1>
+            A little more
+            <br>
+            peace of mind.
+          </h1>
+          <p>
+            Your own simple space for products, expiry dates,
+            warranties and important documents.
+          </p>
+          <div class="story-points">
+            <div>
+              <i>
+                ✓
+              </i>
+              One place for all your products
+            </div>
+            <div>
+              <i>
+                ✓
+              </i>
+              Friendly reminders before dates
+            </div>
+            <div>
+              <i>
+                ✓
+              </i>
+              Your data kept in your account
+            </div>
+          </div>
+        </div>
+        <div class="story-footer">
+          Make your things count
+          <span>
+            ✳
+          </span>
+        </div>
+      </section>
+      <section class="auth-side">
+        <div class="auth-card">
+          <div class="eyebrow">
+            GET STARTED
+          </div>
+          <h2>
+            Create your account
+          </h2>
+          <p class="auth-subtitle">
+            It only takes a minute to set up your personal tracker.
+          </p>
+          <form id="registerForm">
+            <label class="input-label">
+              Full name
+              <input
+                type="text"
+                name="fullName"
+                autocomplete="name"
+                placeholder="Your name"
+                maxlength="120"
+                required
+              >
+            </label>
+            <label class="input-label">
+              Email address
+              <input
+                type="email"
+                name="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+                required
+              >
+            </label>
+            <label class="input-label">
+              Create a password
+              <input
+                type="password"
+                name="password"
+                autocomplete="new-password"
+                placeholder="At least 8 characters"
+                minlength="8"
+                required
+              >
+            </label>
+            <button class="button button-primary" type="submit">
+              Create account
+              <span>
+                →
+              </span>
+            </button>
+            <div id="authMessage" class="auth-message" role="alert">
+            </div>
+          </form>
+          <div class="auth-switch">
+            Already have an account?
+            <a href="/login.html">
+              Log in
+            </a>
+          </div>
+          <div class="auth-privacy">
+            Your password is protected with bcrypt hashing.
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="/js/auth.js" defer>
+    </script>
+  </body>
+</html>

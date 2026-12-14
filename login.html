@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+      Log in — ExpiryAlert
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="/css/auth.css">
+  </head>
+  <body>
+    <main class="auth-layout">
+      <section class="auth-story">
+        <a class="brand" href="/login.html">
+          <span class="brand-mark">
+            E
+          </span>
+          <span>
+            expiry<span class="brand-light">alert</span>
+            <small>
+              PRODUCT CARE, SIMPLIFIED
+            </small>
+          </span>
+        </a>
+        <div class="story-content">
+          <span class="story-kicker">
+            A calmer way to keep track
+          </span>
+          <h1>
+            Make what you own
+            <br>
+            last a little longer.
+          </h1>
+          <p>
+            Keep expiry dates, warranties and receipts together.
+            We’ll help you remember the important stuff.
+          </p>
+          <div class="story-points">
+            <div>
+              <i>
+                ✓
+              </i>
+              Know what’s expiring soon
+            </div>
+            <div>
+              <i>
+                ✓
+              </i>
+              Find your warranty in seconds
+            </div>
+            <div>
+              <i>
+                ✓
+              </i>
+              Waste less, worry less
+            </div>
+          </div>
+        </div>
+        <div class="story-footer">
+          A little care goes a long way
+          <span>
+            ✳
+          </span>
+        </div>
+      </section>
+      <section class="auth-side">
+        <div class="auth-card">
+          <div class="eyebrow">
+            WELCOME BACK
+          </div>
+          <h2>
+            Log in to your account
+          </h2>
+          <p class="auth-subtitle">
+            Your products and reminders are waiting for you.
+          </p>
+          <form id="loginForm">
+            <label class="input-label">
+              Email address
+              <input
+                type="email"
+                name="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+                required
+              >
+            </label>
+            <label class="input-label">
+              Password
+              <input
+                type="password"
+                name="password"
+                autocomplete="current-password"
+                placeholder="Enter your password"
+                required
+              >
+            </label>
+            <button class="button button-primary" type="submit">
+              Log in
+              <span>
+                →
+              </span>
+            </button>
+            <div id="authMessage" class="auth-message" role="alert">
+            </div>
+          </form>
+          <div class="auth-switch">
+            New to ExpiryAlert?
+            <a href="/register.html">
+              Create an account
+            </a>
+          </div>
+          <div class="auth-privacy">
+            Your account is protected with encrypted passwords.
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="/js/auth.js" defer>
+    </script>
+  </body>
+</html>
